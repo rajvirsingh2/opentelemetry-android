@@ -1,0 +1,23 @@
+--------- beginning of main
+12-26 22:44:55.440 19263 19263 I OtelFrameProbe: RMX3842  /  Android 16  /  API 36
+12-26 22:44:56.760 19263 19263 I OtelFrameProbe: Slow layout
+12-26 22:44:56.764 19263 19263 I OtelFrameProbe: Total 97.36 ms   /   Draw 1.88 ms
+12-26 22:44:56.772 19263 19263 I OtelFrameProbe: SDK histogram (ms): {97=1}
+12-26 22:44:56.775 19263 19263 I OtelFrameProbe: Exported app.jank events: 1
+12-26 22:44:56.779 19263 19263 I OtelFrameProbe: Slow layout app.jank {app.jank.frame_count=1, app.jank.period=1.0, app.jank.threshold=0.016}
+12-26 22:44:56.779 19263 19263 I OtelFrameProbe: app.jank  threshold=0.016  count=1
+12-26 22:44:56.784 19263 19263 I OtelFrameProbe: firstDraw=0 layoutNs=86639739 dropped=0 totalNs=97360835 drawNs=1876354
+12-26 22:44:59.177 19263 19263 I OtelFrameProbe: Frozen layout
+12-26 22:44:59.179 19263 19263 I OtelFrameProbe: Total 827.41 ms   /   Draw 0.52 ms
+12-26 22:44:59.182 19263 19263 I OtelFrameProbe: SDK histogram (ms): {827=1}
+12-26 22:44:59.184 19263 19263 I OtelFrameProbe: Exported app.jank events: 2
+12-26 22:44:59.186 19263 19263 I OtelFrameProbe: Frozen layout app.jank {app.jank.frame_count=1, app.jank.period=1.0, app.jank.threshold=0.016}
+12-26 22:44:59.186 19263 19263 I OtelFrameProbe: app.jank  threshold=0.016  count=1
+12-26 22:44:59.188 19263 19263 I OtelFrameProbe: Frozen layout app.jank {app.jank.frame_count=1, app.jank.period=1.0, app.jank.threshold=0.7}
+12-26 22:44:59.188 19263 19263 I OtelFrameProbe: app.jank  threshold=0.7  count=1
+12-26 22:44:59.191 19263 19263 I OtelFrameProbe: firstDraw=0 layoutNs=817176250 dropped=0 totalNs=827409377 drawNs=516354
+12-26 22:45:00.842 19263 19263 I OtelFrameProbe: Control: 820 ms histogram
+12-26 22:45:00.845 19263 19263 I OtelFrameProbe: Exported app.jank events: 2
+12-26 22:45:00.846 19263 19263 I OtelFrameProbe: app.jank {app.jank.frame_count=1, app.jank.period=1.0, app.jank.threshold=0.016}
+12-26 22:45:00.847 19263 19263 I OtelFrameProbe: app.jank {app.jank.frame_count=1, app.jank.period=1.0, app.jank.threshold=0.7}
+12-26 22:45:00.847 19263 19263 I OtelFrameProbe: Finished

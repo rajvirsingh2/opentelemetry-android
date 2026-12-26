@@ -1,0 +1,17 @@
+--------- beginning of main
+12-26 22:44:10.791 17464 17464 I OtelFrameProbe: RMX3842  /  Android 16  /  API 36
+12-26 22:44:12.110 17464 17464 I OtelFrameProbe: Slow layout
+12-26 22:44:12.114 17464 17464 I OtelFrameProbe: Total 100.97 ms   /   Draw 1.89 ms
+12-26 22:44:12.117 17464 17464 I OtelFrameProbe: SDK histogram (ms): {2=1}
+12-26 22:44:12.120 17464 17464 I OtelFrameProbe: Exported app.jank events: 0
+12-26 22:44:12.124 17464 17464 I OtelFrameProbe: firstDraw=0 layoutNs=88707396 dropped=0 totalNs=100971095 drawNs=1890573
+12-26 22:44:14.525 17464 17464 I OtelFrameProbe: Frozen layout
+12-26 22:44:14.527 17464 17464 I OtelFrameProbe: Total 827.98 ms   /   Draw 0.53 ms
+12-26 22:44:14.528 17464 17464 I OtelFrameProbe: SDK histogram (ms): {1=1}
+12-26 22:44:14.530 17464 17464 I OtelFrameProbe: Exported app.jank events: 0
+12-26 22:44:14.531 17464 17464 I OtelFrameProbe: firstDraw=0 layoutNs=818404635 dropped=0 totalNs=827981867 drawNs=529010
+12-26 22:44:16.230 17464 17464 I OtelFrameProbe: Control: 820 ms histogram
+12-26 22:44:16.238 17464 17464 I OtelFrameProbe: Exported app.jank events: 2
+12-26 22:44:16.243 17464 17464 I OtelFrameProbe: app.jank {app.jank.frame_count=1, app.jank.period=1.0, app.jank.threshold=0.016}
+12-26 22:44:16.244 17464 17464 I OtelFrameProbe: app.jank {app.jank.frame_count=1, app.jank.period=1.0, app.jank.threshold=0.7}
+12-26 22:44:16.244 17464 17464 I OtelFrameProbe: Finished
